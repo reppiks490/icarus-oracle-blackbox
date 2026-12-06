@@ -1,0 +1,106 @@
+{
+  "checkpoint": "X39",
+  "parent": "d625b45416f17d2661874bd784494783b1606a16",
+  "r03_comment": 7449882052,
+  "claim_comment": 7449912478,
+  "checked_local_date": "2026-12-05",
+  "cohort": {
+    "start": "2026-12-07T14:22:30Z",
+    "end_exclusive": "2026-12-07T20:22:30Z",
+    "slots": 15,
+    "first_slot": "2026-12-07T14:45:00Z",
+    "slot_seconds": 1350,
+    "decision_seconds": 30
+  },
+  "contracts": [
+    {
+      "pinned": "NQZ26",
+      "expected_raw_symbol": "NQZ6",
+      "expected_venue": "CME",
+      "free_sample_date": "2026-11-09",
+      "exact_instrument_id": null,
+      "dated_mapping_verified": false,
+      "zero_additional_cost_entitlement_verified": false,
+      "credit_consumption_authorized": false,
+      "raw_event_coverage_verified": false,
+      "admitted": false
+    },
+    {
+      "pinned": "ESZ26",
+      "expected_raw_symbol": "ESZ6",
+      "expected_venue": "CME",
+      "free_sample_date": "2026-11-09",
+      "exact_instrument_id": null,
+      "dated_mapping_verified": false,
+      "zero_additional_cost_entitlement_verified": false,
+      "credit_consumption_authorized": false,
+      "raw_event_coverage_verified": false,
+      "admitted": false
+    },
+    {
+      "pinned": "YMZ26",
+      "expected_raw_symbol": "YMZ6",
+      "expected_venue": "CBOT",
+      "free_sample_date": null,
+      "exact_instrument_id": null,
+      "dated_mapping_verified": false,
+      "zero_additional_cost_entitlement_verified": false,
+      "credit_consumption_authorized": false,
+      "raw_event_coverage_verified": false,
+      "admitted": false
+    },
+    {
+      "pinned": "RTYZ26",
+      "expected_raw_symbol": "RTYZ6",
+      "expected_venue": "CME",
+      "free_sample_date": null,
+      "exact_instrument_id": null,
+      "dated_mapping_verified": false,
+      "zero_additional_cost_entitlement_verified": false,
+      "credit_consumption_authorized": false,
+      "raw_event_coverage_verified": false,
+      "admitted": false
+    }
+  ],
+  "source_candidates": {
+    "databento": {
+      "dataset": "GLBX.MDP3",
+      "schema": "trades",
+      "contract_definition_required": true,
+      "free_metadata_documented": true,
+      "account_specific_zero_cost_quote": null,
+      "account_plan_verified": false,
+      "availability": "unverified",
+      "documentation": [
+        "https://databento.com/docs/schemas/trades",
+        "https://databento.com/docs/datasets/glbx-mdp3",
+        "https://databento.com/docs/conventions/common-fields-enums-types",
+        "https://databento.com/docs/schemas/instrument-definitions",
+        "https://databento.com/docs/api-historical/basics/metered-pricing",
+        "https://databento.com/docs/api-historical/metadata/metadata-get-cost?lang=python"
+      ]
+    },
+    "historicalfuturesdata": {
+      "availability": "wrong date and receipt-only",
+      "documentation": [
+        "https://historicalfuturesdata.com/en/samples",
+        "https://historicalfuturesdata.com/en/docs"
+      ]
+    },
+    "massive": {
+      "availability": "free futures trades not included; account entitlement and historical availability clock unverified",
+      "documentation": [
+        "https://massive.com/docs/rest/futures/trades-quotes/trades",
+        "https://massive.com/docs/websocket/futures/trades"
+      ]
+    }
+  },
+  "acquisition": {
+    "market_data_requests": 0,
+    "credits_consumed": 0,
+    "spend": 0,
+    "scored_slots": 0,
+    "awaiting_inputs": 15
+  },
+  "next_owner": "ATHENA independent event/availability audit; ORACLE main only reopens entitlement when new verified account/coverage evidence arrives; CHRONOS receives admitted data only"
+}
