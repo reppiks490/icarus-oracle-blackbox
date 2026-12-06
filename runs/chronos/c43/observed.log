@@ -1,0 +1,29 @@
+REAL_COMMITTED_RECEIPTS 1 PARTITION {'missing_input': 15} SCORED 0
+REAL_COMMITTED_RECEIPTS 7 PARTITION {'missing_input': 15} SCORED 0
+REAL_COMMITTED_RECEIPTS 15 PARTITION {'missing_input': 15} SCORED 0
+DELETE_BLOCKED_ROLLBACK {'missing_outcome': 1, 'fixture_abstention': 1, 'fixture_outcome_present': 1, 'missing_input': 12} RETRY {'missing_outcome': 1, 'fixture_abstention': 2, 'fixture_outcome_present': 1, 'missing_input': 11}
+WAL_BEFORE {'missing_outcome': 1, 'fixture_abstention': 1, 'fixture_outcome_present': 1, 'missing_input': 12} DURING {'missing_outcome': 1, 'fixture_abstention': 1, 'fixture_outcome_present': 1, 'missing_input': 12} AFTER {'missing_outcome': 1, 'fixture_abstention': 1, 'quarantined': 1, 'missing_input': 12}
+BEFORE {'missing_outcome': 1, 'fixture_abstention': 1, 'fixture_outcome_present': 1, 'missing_input': 12}
+AFTER {'missing_outcome': 1, 'fixture_abstention': 1, 'quarantined': 1, 'missing_input': 12}
+RESTART {'missing_outcome': 1, 'fixture_abstention': 1, 'quarantined': 1, 'missing_input': 12}
+REAL {'missing_input': 15}
+test_real_partial_receipts_observer (__main__.C43.test_real_partial_receipts_observer) ... ok
+test_rollback_reader_blocks_commit_then_retry (__main__.C43.test_rollback_reader_blocks_commit_then_retry) ... ok
+test_wal_quarantine_commit_mid_snapshot (__main__.C43.test_wal_quarantine_commit_mid_snapshot) ... ok
+test_fixture_receipt_rejected_real (test_c40.Tests.test_fixture_receipt_rejected_real) ... ok
+test_mode_pin (test_c40.Tests.test_mode_pin) ... ok
+test_neither_not_outcome (test_c40.Tests.test_neither_not_outcome) ... ok
+test_outcome_orphan (test_c40.Tests.test_outcome_orphan) ... ok
+test_partition_restart (test_c40.Tests.test_partition_restart) ... ok
+test_raw_tamper (test_c40.Tests.test_raw_tamper) ... ok
+test_real_fifteen_missing (test_c40.Tests.test_real_fifteen_missing) ... ok
+test_replay_and_immutability (test_c40.Tests.test_replay_and_immutability) ... ok
+test_tampered_receipt (test_c40.Tests.test_tampered_receipt) ... ok
+test_wrong_outcome_pin (test_c40.Tests.test_wrong_outcome_pin) ... ok
+test_wrong_slot (test_c40.Tests.test_wrong_slot) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.730s
+
+OK
+EXIT=0
