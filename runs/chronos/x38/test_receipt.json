@@ -1,0 +1,38 @@
+{
+  "red": {
+    "passed": 17,
+    "failed": [
+      "15 fixed slots and exact final expiry: assertion failed",
+      "complete synthetic manifest structurally admitted: assertion failed",
+      "YM alone low sweep: assertion failed",
+      "RTY alone high sweep: assertion failed",
+      "opposite peer sweeps conflict: assertion failed",
+      "missing peer is invalid not abstention: assertion failed",
+      "malformed numeric bounds reject: assertion failed",
+      "no outcome not scored: assertion failed",
+      "all slots explicitly counted: assertion failed",
+      "duplicate slot rejected: assertion failed"
+    ],
+    "total": 27
+  },
+  "green": {
+    "passed": 27,
+    "failed": [],
+    "total": 27
+  },
+  "actualMissingQuartet": {
+    "ok": false,
+    "reasons": [
+      "incomplete_or_duplicate_quartet"
+    ]
+  },
+  "unavailableCohort": {
+    "total": 15,
+    "missingInput": 15,
+    "neither": 0,
+    "conflict": 0,
+    "triggered": 0,
+    "missingOutcome": 0,
+    "scored": 0
+  }
+}
