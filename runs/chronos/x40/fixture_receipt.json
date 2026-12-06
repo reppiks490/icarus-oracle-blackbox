@@ -1,0 +1,416 @@
+{
+  "artifact_sha256": "9ec1187b5a471388bb1fc74402555a4ce15bda3ad08e7781353e1db0fbacab4b",
+  "cohort": "X38-2026-12-07",
+  "cutoff_ns": 1796654730000000000,
+  "extrema": {
+    "ESZ26": {
+      "firstHigh": {
+        "available_ns": 1796654700000001001,
+        "contract": "ESZ26",
+        "event_ns": 1796654700000001000,
+        "instrument": "ES-fixture",
+        "ordinal": 3,
+        "partition": "ES-fixture",
+        "price_ticks": 99,
+        "row_index": 6,
+        "row_sha256": "ed357ae9e407f918a8da5dd292cdae79d603ccc358be8fe97c0ff95e9efb2bd7"
+      },
+      "firstLow": {
+        "available_ns": 1796654700000003001,
+        "contract": "ESZ26",
+        "event_ns": 1796654700000003000,
+        "instrument": "ES-fixture",
+        "ordinal": 5,
+        "partition": "ES-fixture",
+        "price_ticks": 89,
+        "row_index": 16,
+        "row_sha256": "c6986a4386b55d21ea800a1b76f950fd6826872528a07a7a521127c9d987362b"
+      },
+      "priorHigh": {
+        "available_ns": 1796654699999998001,
+        "contract": "ESZ26",
+        "event_ns": 1796654699999998000,
+        "instrument": "ES-fixture",
+        "ordinal": 1,
+        "partition": "ES-fixture",
+        "price_ticks": 100,
+        "row_index": 4,
+        "row_sha256": "0fa3ebc27488c48ba4e00e2e1e4c7d18f944eb23f3dc836649da3faefe045d19"
+      },
+      "priorLow": {
+        "available_ns": 1796654699999999001,
+        "contract": "ESZ26",
+        "event_ns": 1796654699999999000,
+        "instrument": "ES-fixture",
+        "ordinal": 2,
+        "partition": "ES-fixture",
+        "price_ticks": 90,
+        "row_index": 5,
+        "row_sha256": "64eaa96f3e89d6fde29bd71c201fe542724fa372734db848a6cbb33493c12e1d"
+      }
+    },
+    "NQZ26": {
+      "firstHigh": {
+        "available_ns": 1796654700000001001,
+        "contract": "NQZ26",
+        "event_ns": 1796654700000001000,
+        "instrument": "NQ-fixture",
+        "ordinal": 3,
+        "partition": "NQ-fixture",
+        "price_ticks": 99,
+        "row_index": 2,
+        "row_sha256": "c394c1f73e801dfa0ac4f2d50ad7d235299d86900192861b0c04b3fbfd772e88"
+      },
+      "firstLow": {
+        "available_ns": 1796654700000002001,
+        "contract": "NQZ26",
+        "event_ns": 1796654700000002000,
+        "instrument": "NQ-fixture",
+        "ordinal": 4,
+        "partition": "NQ-fixture",
+        "price_ticks": 91,
+        "row_index": 3,
+        "row_sha256": "54358972928d1ba85d384b675ea456ea87d971ec21b0a501463912cb88d3834e"
+      },
+      "priorHigh": {
+        "available_ns": 1796654699999998001,
+        "contract": "NQZ26",
+        "event_ns": 1796654699999998000,
+        "instrument": "NQ-fixture",
+        "ordinal": 1,
+        "partition": "NQ-fixture",
+        "price_ticks": 100,
+        "row_index": 0,
+        "row_sha256": "e1bfccd82216057f82644f6fa8c38cf5873d52e622e0ec5c3b12adfc216a6001"
+      },
+      "priorLow": {
+        "available_ns": 1796654699999999001,
+        "contract": "NQZ26",
+        "event_ns": 1796654699999999000,
+        "instrument": "NQ-fixture",
+        "ordinal": 2,
+        "partition": "NQ-fixture",
+        "price_ticks": 90,
+        "row_index": 1,
+        "row_sha256": "0ab06dcae7f80bd89bc15c7f48d97946fbb3f9d75c5b0f05daeac3040bd68c3d"
+      }
+    },
+    "RTYZ26": {
+      "firstHigh": {
+        "available_ns": 1796654700000001001,
+        "contract": "RTYZ26",
+        "event_ns": 1796654700000001000,
+        "instrument": "RTY-fixture",
+        "ordinal": 3,
+        "partition": "RTY-fixture",
+        "price_ticks": 99,
+        "row_index": 14,
+        "row_sha256": "450849ae41b242e8eca10b0c2d0974b38750ac7e556e2a9d520af11ca643ca9c"
+      },
+      "firstLow": {
+        "available_ns": 1796654700000002001,
+        "contract": "RTYZ26",
+        "event_ns": 1796654700000002000,
+        "instrument": "RTY-fixture",
+        "ordinal": 4,
+        "partition": "RTY-fixture",
+        "price_ticks": 91,
+        "row_index": 15,
+        "row_sha256": "8e8b8e1b1040629af57dc64e15bc08a4f35fd1e2fc8986ca3626fe28714741e5"
+      },
+      "priorHigh": {
+        "available_ns": 1796654699999998001,
+        "contract": "RTYZ26",
+        "event_ns": 1796654699999998000,
+        "instrument": "RTY-fixture",
+        "ordinal": 1,
+        "partition": "RTY-fixture",
+        "price_ticks": 100,
+        "row_index": 12,
+        "row_sha256": "8e0f7c8eaaa892ca769629f34e4fb76fd2d6899289e47ec168d7d4d23e02a489"
+      },
+      "priorLow": {
+        "available_ns": 1796654699999999001,
+        "contract": "RTYZ26",
+        "event_ns": 1796654699999999000,
+        "instrument": "RTY-fixture",
+        "ordinal": 2,
+        "partition": "RTY-fixture",
+        "price_ticks": 90,
+        "row_index": 13,
+        "row_sha256": "a3ccdb70fa8e5a1ae4f05609ddd8dc409b3df0640cfad22f3fbfa8fb363488a3"
+      }
+    },
+    "YMZ26": {
+      "firstHigh": {
+        "available_ns": 1796654700000001001,
+        "contract": "YMZ26",
+        "event_ns": 1796654700000001000,
+        "instrument": "YM-fixture",
+        "ordinal": 3,
+        "partition": "YM-fixture",
+        "price_ticks": 99,
+        "row_index": 10,
+        "row_sha256": "8c2ec4a285d3fd1b025dda698e036f0ebe8fac1fbf6895b1485f7990b35fc362"
+      },
+      "firstLow": {
+        "available_ns": 1796654700000002001,
+        "contract": "YMZ26",
+        "event_ns": 1796654700000002000,
+        "instrument": "YM-fixture",
+        "ordinal": 4,
+        "partition": "YM-fixture",
+        "price_ticks": 91,
+        "row_index": 11,
+        "row_sha256": "233dd713ac9a67d163463e8443b26bc8cd157caa76a41a0a65d6941a77a7059b"
+      },
+      "priorHigh": {
+        "available_ns": 1796654699999998001,
+        "contract": "YMZ26",
+        "event_ns": 1796654699999998000,
+        "instrument": "YM-fixture",
+        "ordinal": 1,
+        "partition": "YM-fixture",
+        "price_ticks": 100,
+        "row_index": 8,
+        "row_sha256": "603a115e848b0a1b3c21ea3b753b5ffd94f921438539c9fd9694b710ca25838a"
+      },
+      "priorLow": {
+        "available_ns": 1796654699999999001,
+        "contract": "YMZ26",
+        "event_ns": 1796654699999999000,
+        "instrument": "YM-fixture",
+        "ordinal": 2,
+        "partition": "YM-fixture",
+        "price_ticks": 90,
+        "row_index": 9,
+        "row_sha256": "44a9cb1f4891482d892584dcfcea4a0f0e92c674ae21941e148499de1dd21378"
+      }
+    }
+  },
+  "mode": "fixture",
+  "parent": "d625b45416f17d2661874bd784494783b1606a16",
+  "pinned_artifact_sha256": "9ec1187b5a471388bb1fc74402555a4ce15bda3ad08e7781353e1db0fbacab4b",
+  "pinned_witness_sha256": "639a68aef10046989a42b4dafde367a98f679849d73a6a5311df435360bcb397",
+  "reason": null,
+  "receipt_sha256": "909897a7bdb66dce2929a1af377c87c0134b3402e6c543804ef22a8d81422ddc",
+  "schema": "x40.admission.v1",
+  "scoring_authorized": false,
+  "selected": {
+    "ESZ26": {
+      "count": 5,
+      "row_set_sha256": "8c74941a4472f30f1fa06506a91ab85b27441e80fb85c5a41e26ba0b54c4562f",
+      "rows": [
+        {
+          "available_ns": 1796654699999998001,
+          "contract": "ESZ26",
+          "event_ns": 1796654699999998000,
+          "instrument": "ES-fixture",
+          "ordinal": 1,
+          "partition": "ES-fixture",
+          "price_ticks": 100,
+          "row_index": 4,
+          "row_sha256": "0fa3ebc27488c48ba4e00e2e1e4c7d18f944eb23f3dc836649da3faefe045d19"
+        },
+        {
+          "available_ns": 1796654699999999001,
+          "contract": "ESZ26",
+          "event_ns": 1796654699999999000,
+          "instrument": "ES-fixture",
+          "ordinal": 2,
+          "partition": "ES-fixture",
+          "price_ticks": 90,
+          "row_index": 5,
+          "row_sha256": "64eaa96f3e89d6fde29bd71c201fe542724fa372734db848a6cbb33493c12e1d"
+        },
+        {
+          "available_ns": 1796654700000001001,
+          "contract": "ESZ26",
+          "event_ns": 1796654700000001000,
+          "instrument": "ES-fixture",
+          "ordinal": 3,
+          "partition": "ES-fixture",
+          "price_ticks": 99,
+          "row_index": 6,
+          "row_sha256": "ed357ae9e407f918a8da5dd292cdae79d603ccc358be8fe97c0ff95e9efb2bd7"
+        },
+        {
+          "available_ns": 1796654700000002001,
+          "contract": "ESZ26",
+          "event_ns": 1796654700000002000,
+          "instrument": "ES-fixture",
+          "ordinal": 4,
+          "partition": "ES-fixture",
+          "price_ticks": 91,
+          "row_index": 7,
+          "row_sha256": "9046c9f65019baffca875c9f8d1082c9cedf0954280edcc0363d0e2be06bfeda"
+        },
+        {
+          "available_ns": 1796654700000003001,
+          "contract": "ESZ26",
+          "event_ns": 1796654700000003000,
+          "instrument": "ES-fixture",
+          "ordinal": 5,
+          "partition": "ES-fixture",
+          "price_ticks": 89,
+          "row_index": 16,
+          "row_sha256": "c6986a4386b55d21ea800a1b76f950fd6826872528a07a7a521127c9d987362b"
+        }
+      ]
+    },
+    "NQZ26": {
+      "count": 4,
+      "row_set_sha256": "437a427b11cb01c8d2905cb577a272bc8dce811e4f895c32e169db1b9fee68ab",
+      "rows": [
+        {
+          "available_ns": 1796654699999998001,
+          "contract": "NQZ26",
+          "event_ns": 1796654699999998000,
+          "instrument": "NQ-fixture",
+          "ordinal": 1,
+          "partition": "NQ-fixture",
+          "price_ticks": 100,
+          "row_index": 0,
+          "row_sha256": "e1bfccd82216057f82644f6fa8c38cf5873d52e622e0ec5c3b12adfc216a6001"
+        },
+        {
+          "available_ns": 1796654699999999001,
+          "contract": "NQZ26",
+          "event_ns": 1796654699999999000,
+          "instrument": "NQ-fixture",
+          "ordinal": 2,
+          "partition": "NQ-fixture",
+          "price_ticks": 90,
+          "row_index": 1,
+          "row_sha256": "0ab06dcae7f80bd89bc15c7f48d97946fbb3f9d75c5b0f05daeac3040bd68c3d"
+        },
+        {
+          "available_ns": 1796654700000001001,
+          "contract": "NQZ26",
+          "event_ns": 1796654700000001000,
+          "instrument": "NQ-fixture",
+          "ordinal": 3,
+          "partition": "NQ-fixture",
+          "price_ticks": 99,
+          "row_index": 2,
+          "row_sha256": "c394c1f73e801dfa0ac4f2d50ad7d235299d86900192861b0c04b3fbfd772e88"
+        },
+        {
+          "available_ns": 1796654700000002001,
+          "contract": "NQZ26",
+          "event_ns": 1796654700000002000,
+          "instrument": "NQ-fixture",
+          "ordinal": 4,
+          "partition": "NQ-fixture",
+          "price_ticks": 91,
+          "row_index": 3,
+          "row_sha256": "54358972928d1ba85d384b675ea456ea87d971ec21b0a501463912cb88d3834e"
+        }
+      ]
+    },
+    "RTYZ26": {
+      "count": 4,
+      "row_set_sha256": "5bd732133e540335b516de09a081faf478321a06bd66eb4ea9f46f21bbdc69fd",
+      "rows": [
+        {
+          "available_ns": 1796654699999998001,
+          "contract": "RTYZ26",
+          "event_ns": 1796654699999998000,
+          "instrument": "RTY-fixture",
+          "ordinal": 1,
+          "partition": "RTY-fixture",
+          "price_ticks": 100,
+          "row_index": 12,
+          "row_sha256": "8e0f7c8eaaa892ca769629f34e4fb76fd2d6899289e47ec168d7d4d23e02a489"
+        },
+        {
+          "available_ns": 1796654699999999001,
+          "contract": "RTYZ26",
+          "event_ns": 1796654699999999000,
+          "instrument": "RTY-fixture",
+          "ordinal": 2,
+          "partition": "RTY-fixture",
+          "price_ticks": 90,
+          "row_index": 13,
+          "row_sha256": "a3ccdb70fa8e5a1ae4f05609ddd8dc409b3df0640cfad22f3fbfa8fb363488a3"
+        },
+        {
+          "available_ns": 1796654700000001001,
+          "contract": "RTYZ26",
+          "event_ns": 1796654700000001000,
+          "instrument": "RTY-fixture",
+          "ordinal": 3,
+          "partition": "RTY-fixture",
+          "price_ticks": 99,
+          "row_index": 14,
+          "row_sha256": "450849ae41b242e8eca10b0c2d0974b38750ac7e556e2a9d520af11ca643ca9c"
+        },
+        {
+          "available_ns": 1796654700000002001,
+          "contract": "RTYZ26",
+          "event_ns": 1796654700000002000,
+          "instrument": "RTY-fixture",
+          "ordinal": 4,
+          "partition": "RTY-fixture",
+          "price_ticks": 91,
+          "row_index": 15,
+          "row_sha256": "8e8b8e1b1040629af57dc64e15bc08a4f35fd1e2fc8986ca3626fe28714741e5"
+        }
+      ]
+    },
+    "YMZ26": {
+      "count": 4,
+      "row_set_sha256": "a669787a3e3691d6e99f0379752c84e2ed7ced935e136d073875ba427658e8d0",
+      "rows": [
+        {
+          "available_ns": 1796654699999998001,
+          "contract": "YMZ26",
+          "event_ns": 1796654699999998000,
+          "instrument": "YM-fixture",
+          "ordinal": 1,
+          "partition": "YM-fixture",
+          "price_ticks": 100,
+          "row_index": 8,
+          "row_sha256": "603a115e848b0a1b3c21ea3b753b5ffd94f921438539c9fd9694b710ca25838a"
+        },
+        {
+          "available_ns": 1796654699999999001,
+          "contract": "YMZ26",
+          "event_ns": 1796654699999999000,
+          "instrument": "YM-fixture",
+          "ordinal": 2,
+          "partition": "YM-fixture",
+          "price_ticks": 90,
+          "row_index": 9,
+          "row_sha256": "44a9cb1f4891482d892584dcfcea4a0f0e92c674ae21941e148499de1dd21378"
+        },
+        {
+          "available_ns": 1796654700000001001,
+          "contract": "YMZ26",
+          "event_ns": 1796654700000001000,
+          "instrument": "YM-fixture",
+          "ordinal": 3,
+          "partition": "YM-fixture",
+          "price_ticks": 99,
+          "row_index": 10,
+          "row_sha256": "8c2ec4a285d3fd1b025dda698e036f0ebe8fac1fbf6895b1485f7990b35fc362"
+        },
+        {
+          "available_ns": 1796654700000002001,
+          "contract": "YMZ26",
+          "event_ns": 1796654700000002000,
+          "instrument": "YM-fixture",
+          "ordinal": 4,
+          "partition": "YM-fixture",
+          "price_ticks": 91,
+          "row_index": 11,
+          "row_sha256": "233dd713ac9a67d163463e8443b26bc8cd157caa76a41a0a65d6941a77a7059b"
+        }
+      ]
+    }
+  },
+  "signal": "bull",
+  "slot_ns": 1796654700000000000,
+  "status": "synthetic_admitted",
+  "witness_sha256": "639a68aef10046989a42b4dafde367a98f679849d73a6a5311df435360bcb397"
+}
