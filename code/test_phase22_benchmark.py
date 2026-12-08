@@ -1,4 +1,6 @@
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from fractions import Fraction as F
 from phase22_benchmark import predictions,evaluate,load,TARGETS
 class BenchmarkTests(unittest.TestCase):
@@ -10,5 +12,13 @@ class BenchmarkTests(unittest.TestCase):
         rows=load();del rows['2026-09-21'];out=evaluate(rows);self.assertIn('2026-09-22',out['missing_dates']);self.assertEqual(len(out['scored_dates']),7)
     def test_no_outcome_in_prediction(self):
         rows=load();a=evaluate(rows)['details'][0]['predictions'];rows['2026-09-22']['rth_high']=F(99999);b=evaluate(rows)['details'][0]['predictions'];self.assertEqual(a,b)
+    def test_noncanonical_date_is_rejected(self):
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'sessions.csv'
+            path.write_text('date,overnight_high,overnight_low,rth_high,rth_low\n'
+                            '20260922,120,95,125,92\n', encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'canonical session date'):
+                load(path)
+
     def test_exact_count(self):self.assertTrue(all(v['combined']['n']==16 for v in evaluate(load())['summary'].values()))
 if __name__=='__main__':unittest.main()
