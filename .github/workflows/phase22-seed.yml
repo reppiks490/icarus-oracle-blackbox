@@ -1,0 +1,50 @@
+name: phase22-seed
+
+on:
+  pull_request:
+    paths:
+      - 'code/**'
+      - 'docs/PHASE22_SESSIONS.csv'
+      - '.github/workflows/phase22-seed.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'code/**'
+      - 'docs/PHASE22_SESSIONS.csv'
+      - '.github/workflows/phase22-seed.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phase22-seed-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  seed:
+    name: Phase XXII seed / ${{ matrix.os }} / Python ${{ matrix.python-version }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            python-version: '3.11'
+          - os: ubuntu-latest
+            python-version: '3.12'
+          - os: ubuntu-latest
+            python-version: '3.13'
+          - os: windows-latest
+            python-version: '3.12'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      # Checked-in Phase XXII seed only. This does not qualify separate V14
+      # archives, forecast accuracy, or execution authority.
+      - name: Verify seed contracts and frozen benchmark replay
+        run: python -m unittest discover -s code -p 'test_phase22*.py' -v
