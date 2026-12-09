@@ -11,7 +11,8 @@ def load(path=None):
     with open(path,newline='') as f:
         rows={}
         for row in csv.DictReader(f):
-            d=row['date'];date.fromisoformat(d)
+            d=row['date']
+            if date.fromisoformat(d).isoformat()!=d:raise ValueError('expected canonical session date YYYY-MM-DD')
             if d in rows:raise ValueError('duplicate date')
             values={k:F(row[k]) for k in ('overnight_high','overnight_low','rth_high','rth_low')}
             if any(v<=0 or v*4%1 for v in values.values()) or values['overnight_high']<values['overnight_low'] or values['rth_high']<values['rth_low']:raise ValueError('invalid session')
